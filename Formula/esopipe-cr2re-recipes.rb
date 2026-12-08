@@ -41,12 +41,7 @@ class EsopipeCr2reRecipes < Formula
                             "--with-curl=#{Formula["curl"].prefix}",
                             "--with-gsl=#{Formula["gsl"].prefix}"
       system "make", "install"
-      update_workflows
     end
-    rm_r bin
-  end
-
-  def update_workflows
     workflow_dir_1 = prefix/"share/reflex/workflows/#{name_version}"
     workflow_dir_2 = prefix/"share/esopipes/#{name_version}/reflex"
 
@@ -65,6 +60,7 @@ class EsopipeCr2reRecipes < Formula
 
       cp workflow, workflow_dir_2
     end
+    rm_r bin
   end
 
   test do

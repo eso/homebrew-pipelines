@@ -40,11 +40,7 @@ class EsopipeMatisseRecipes < Formula
                             "--with-erfa=#{Formula["erfa"].prefix}",
                             "--with-curl=#{Formula["curl"].prefix}"
       system "make", "install"
-      update_workflows
     end
-  end
-
-  def update_workflows
     workflow_dir_1 = prefix/"share/reflex/workflows/#{name_version}"
     workflow_dir_2 = prefix/"share/esopipes/#{name_version}/reflex"
 

@@ -35,11 +35,7 @@ class EsopipeMidiRecipes < Formula
                             "--with-cfitsio=#{Formula["cfitsio"].prefix}",
                             "--with-cpl=#{Formula["cpl@7.4"].prefix}"
       system "make", "install"
-      update_workflows
     end
-  end
-
-  def update_workflows
     workflow_dir_1 = prefix/"share/reflex/workflows/#{name_version}"
     workflow_dir_2 = prefix/"share/esopipes/#{name_version}/reflex"
 
