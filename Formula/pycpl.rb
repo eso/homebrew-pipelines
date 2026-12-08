@@ -3,22 +3,13 @@ class Pycpl < Formula
 
   desc "Python Language Bindings for CPL"
   homepage "https://www.eso.org/sci/software/pycpl/"
-  url "https://ftp.eso.org/pub/dfs/pipelines/libraries/pycpl/pycpl-1.0.4.tar.gz"
-  sha256 "85e5d3750a0d5bec4be47bce840bfcb47c7c54f0b31587e66b75b6c4ac46a9c4"
+  url "https://ftp.eso.org/pub/dfs/pipelines/libraries/pycpl/pycpl-1.0.5.tar.gz"
+  sha256 "0baa50f160ebb6fc5e6db0d1cfcea09e730c96cd2a0ac3a42fe5a54950eb7227"
   license "GPL-2.0-or-later"
-  revision 1
 
   livecheck do
     url "https://ftp.eso.org/pub/dfs/pipelines/libraries/pycpl/"
     regex(/href=.*?pycpl[._-]v?(\d+(?:\.\d+)+)\.t/i)
-  end
-
-  bottle do
-    root_url "https://github.com/eso/homebrew-pipelines/releases/download/pycpl-1.0.4_1"
-    sha256 cellar: :any, arm64_golden_gate: "01226e2168a5a5af61022c45e0f4e31e5dd7198c433fe07fdcc9598ad45c4046"
-    sha256 cellar: :any, arm64_tahoe:       "ff91f286596e1fe245a5b335f2d7a693d604b8c24629624990a8a95f6342814b"
-    sha256 cellar: :any, arm64_sequoia:     "0a83da34517ffdc5e87b76f3dab0de8019bf4d37886d70559b8b5028aa99c8e1"
-    sha256 cellar: :any, x86_64_linux:      "d5c0b152355d8a7ad913002d20f39ef01c35efd0f0cf43fd44ab74c107b74464"
   end
 
   depends_on "cmake" => :build
@@ -31,13 +22,13 @@ class Pycpl < Formula
   depends_on "python@3.11"
 
   resource "astropy" do
-    url "https://files.pythonhosted.org/packages/94/d2/d2081156845793570dede8454cbe312dec7f337a842b437d00f48d65ecf4/astropy-8.0.0.tar.gz"
-    sha256 "7f4de5db41f26f140433eddd78458abfc1c19b8037f9f8a89c33853cfba1fdc3"
+    url "https://files.pythonhosted.org/packages/64/4a/38a84e2a73cffab7469c46daf044edd48a1ed5dfaf084f016fe7df52cf2b/astropy-8.0.3.tar.gz"
+    sha256 "ac61e25a291a45c1611e7d21cee42bd93484febafe3bc62ecb90d2f56aba9e3f"
   end
 
   resource "astropy-iers-data" do
-    url "https://files.pythonhosted.org/packages/67/3c/534eb2ec8c29efbb46cd4986392e92177a055780468a86d5e3f921f75bca/astropy_iers_data-0.2026.6.22.1.23.34.tar.gz"
-    sha256 "15e12a6863a366ff4a4d246087afb75f71a00d1fed86b9fd6d86f29a71809d38"
+    url "https://files.pythonhosted.org/packages/58/34/f4b8f0aa81eb8e87586928d43c61d8302fb2edb439b2fb1c05b8bbcd8888/astropy_iers_data-0.2026.12.7.0.34.41.tar.gz"
+    sha256 "bf34936dc5ef262c8c897548eb1f3f0d0ef97ccab487bae4ee643e9c77623251"
   end
 
   resource "numpy" do
@@ -46,8 +37,8 @@ class Pycpl < Formula
   end
 
   resource "packaging" do
-    url "https://files.pythonhosted.org/packages/d7/f1/e7a6dd94a8d4a5626c03e4e99c87f241ba9e350cd9e6d75123f992427270/packaging-26.2.tar.gz"
-    sha256 "ff452ff5a3e828ce110190feff1178bb1f2ea2281fa2075aadb987c2fb221661"
+    url "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz"
+    sha256 "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"
   end
 
   resource "pyerfa" do
@@ -56,8 +47,8 @@ class Pycpl < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz"
-    sha256 "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
+    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
   end
 
   def python3
