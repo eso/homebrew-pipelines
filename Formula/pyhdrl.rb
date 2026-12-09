@@ -13,12 +13,11 @@ class Pyhdrl < Formula
   end
 
   bottle do
-    root_url "https://github.com/eso/homebrew-pipelines/releases/download/pyhdrl-1.0.0"
-    sha256 cellar: :any, arm64_tahoe:   "bbef8af5f821ba475f5d034246427eae6f09f6f4f1f02ee2af8407ee333e3d77"
-    sha256 cellar: :any, arm64_sequoia: "87dae2e26dfc5db25af6577f5fe10235e7a063c967c5019a4f488e064c9575d7"
-    sha256 cellar: :any, arm64_sonoma:  "5f88b9d4c36bbe036e661bbe0bc9d9bc3960ae4476dbf8803f21cc4712f54189"
-    sha256 cellar: :any, sonoma:        "8524866ea970a9c8dfa69bba946a5e6b8b058b911e378cdcbee0a09662b78d4e"
-    sha256 cellar: :any, x86_64_linux:  "23f0a9c5e4c9d48d4f076165edbf84cf1e884e4e7f44479307445008bc205a4f"
+    root_url "https://github.com/eso/homebrew-pipelines/releases/download/pyhdrl-1.0.1"
+    sha256 cellar: :any, arm64_golden_gate: "1afb3ac331ed78f67db8568b92e543f088d6263670b4b789b3066e0501c62311"
+    sha256 cellar: :any, arm64_tahoe:       "91b808910a0bf8b556899adf9bfd48a24ec822f97a11a8dcde8a2d76922e2faf"
+    sha256 cellar: :any, arm64_sequoia:     "58843c5a3b0633a9cc08fe1a814582a159b24a6a2243baddce8097281817965c"
+    sha256 cellar: :any, x86_64_linux:      "f9eb78b224a90da1892e0e7189a41254cba731bacd9012981cef551d685abae7"
   end
 
   depends_on "cmake" => :build
