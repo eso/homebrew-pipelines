@@ -11,11 +11,11 @@ class EsopipeIiinstrumentRecipes < Formula
   end
 
   bottle do
-    root_url "https://github.com/eso/homebrew-pipelines/releases/download/esopipe-iiinstrument-recipes-0.1.17"
-    sha256 cellar: :any, arm64_golden_gate: "f8be9617e594735fe1f1ffdf1513eb07638122e8b31b4df548c99174cf93e9dd"
-    sha256 cellar: :any, arm64_tahoe:       "0128342689216562bea0009a99e7adc259b6c458d318cbf2d8f11e69a12e6727"
-    sha256 cellar: :any, arm64_sequoia:     "754e5496f3a8fceb23984704353a33e100cc6d041ddaa53ca2afa062612a927e"
-    sha256 cellar: :any, x86_64_linux:      "6df2372911914237d96101e40493e1467a5be64728664c849ea2bc68f2c18166"
+    root_url "https://github.com/eso/homebrew-pipelines/releases/download/esopipe-iiinstrument-recipes-0.1.17-2"
+    sha256 cellar: :any, arm64_golden_gate: "edac6ad3efe8ceb275da86ac6b29f50ed6e73be01e92b1d39a00a0ecb7d63de2"
+    sha256 cellar: :any, arm64_tahoe:       "f0ac36d9e719ff1b709d9a81636156ac6e7d4862526541362a280a6457bbe183"
+    sha256 cellar: :any, arm64_sequoia:     "6bd250fc2e5220ec7be791a71beb10f270fb63c46a7259dde272735aeeaeed1d"
+    sha256 cellar: :any, x86_64_linux:      "ad87504d611076394d8170925ffdff729925c3efda89b008491acb9bac66780a"
   end
 
   def name_version
