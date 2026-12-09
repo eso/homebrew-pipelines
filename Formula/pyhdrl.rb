@@ -3,8 +3,8 @@ class Pyhdrl < Formula
 
   desc "Python Language Bindings for HDRL"
   homepage "https://www.eso.org/sci/software/pyhdrl/"
-  url "https://ftp.eso.org/pub/dfs/pipelines/libraries/pyhdrl/pyhdrl-1.0.0.tar.gz"
-  sha256 "a0f3f4381a428b11328d7b534e26f85a1148a198baf89813713aa11b9575c345"
+  url "https://ftp.eso.org/pub/dfs/pipelines/libraries/pyhdrl/pyhdrl-1.0.1.tar.gz"
+  sha256 "964c5dbb4d8f98980855e00b87fae4f8713787d55c26f5c1a8ee8bfa41d640e9"
   license "GPL-2.0-or-later"
 
   livecheck do
