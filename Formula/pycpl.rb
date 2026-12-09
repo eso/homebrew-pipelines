@@ -12,6 +12,14 @@ class Pycpl < Formula
     regex(/href=.*?pycpl[._-]v?(\d+(?:\.\d+)+)\.t/i)
   end
 
+  bottle do
+    root_url "https://github.com/eso/homebrew-pipelines/releases/download/pycpl-1.0.5"
+    sha256 cellar: :any, arm64_golden_gate: "ea467c525001d0fd29649da36035253313b08b7b26720460f72c85802aacef95"
+    sha256 cellar: :any, arm64_tahoe:       "cee37b1ab0dbcff43ac4f20077127f76252b9b7d75f32383f9a8a3cb9ac0db66"
+    sha256 cellar: :any, arm64_sequoia:     "ca4b8f98c68042c6a9e3c379ca64ee760651215cfcfa500b5bffa008d86e8aee"
+    sha256 cellar: :any, x86_64_linux:      "cb2cbe28a45641a3e3e5e580ad294cf82f628ab4c44cf63c4b1f2eccdd481f5e"
+  end
+
   depends_on "cmake" => :build
   depends_on "ninja" => :build
   depends_on "pkg-config" => :build
