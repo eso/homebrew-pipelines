@@ -11,11 +11,11 @@ class Esorex < Formula
   end
 
   bottle do
-    root_url "https://github.com/eso/homebrew-pipelines/releases/download/esorex-3.13.11_1"
-    sha256 arm64_golden_gate: "0e1ce5f0c908110bbd73e8b2dd90d1e79ebd125ed60bf0c530e58d61d1466183"
-    sha256 arm64_tahoe:       "cd50fead33e24d17cfac6a9c0eccfd9226fbcc51d4fbec0b8ae354beb0145d87"
-    sha256 arm64_sequoia:     "418e307130bab7dcd67fa6db967e58040b563872c13c69663c7da7c719aa952a"
-    sha256 x86_64_linux:      "5c688a92d8881cf7802b8d45df1372123566d46ebc90abb9291cf79fd35935fe"
+    root_url "https://github.com/eso/homebrew-pipelines/releases/download/esorex-3.14.1"
+    sha256 arm64_golden_gate: "3728c4d2e86af42901b9045b5f755d6b91a69c1024b6faa6f7929de6e4004ce0"
+    sha256 arm64_tahoe:       "af07716a6f5305742216525cd5351b02ea08694c21dbb471af4bef6c277ea5a3"
+    sha256 arm64_sequoia:     "9946895c3c69b74e293ffd34d0205b35989ab42aac77bec9b1d8920127fc7a4f"
+    sha256 x86_64_linux:      "f84716abcba40de071b4403363809dbd10a326d556b1e52ca52ad88f26a99be3"
   end
 
   depends_on "cpl@7.4"
