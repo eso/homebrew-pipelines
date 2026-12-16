@@ -1,10 +1,9 @@
 class Esorex < Formula
   desc "Execution Tool for European Southern Observatory pipelines"
   homepage "https://www.eso.org/sci/software/cpl/"
-  url "https://ftp.eso.org/pub/dfs/pipelines/libraries/esorex/esorex-3.13.11.tar.gz"
-  sha256 "2aca384e4c6d2010cecc9a51621ce17570d37c07239b9dca62b25aab66aebb12"
+  url "https://ftp.eso.org/pub/dfs/pipelines/libraries/esorex/esorex-3.14.1.tar.gz"
+  sha256 "d5ffd9d21a0c1804659a3633a4589d5e143979ee1e1f4aa856f2c08047ad5046"
   license "GPL-2.0-or-later"
-  revision 1
 
   livecheck do
     url "https://ftp.eso.org/pub/dfs/pipelines/libraries/esorex/"
